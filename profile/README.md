@@ -83,7 +83,7 @@ An interactive guide and playground for Rattle: read a short lesson, run the exa
 
 - Links and prices on this page were checked on 19 December 2026. If a product is not live yet, it is labelled coming soon above rather than linked to a dead page.
 - The open-source tools are early and their star counts are small. They are free to inspect, run and fork — judge them by the code and the checks, not by badges.
-- both MCP tools are on npm: run them with `npx @omnilertlab/mcp-doctor` and `npx @omnilertlab/mcp-lock`.
+- Both MCP tools are on npm: run them with `npx @omnilertlab/mcp-doctor` and `npx @omnilertlab/mcp-lock`.
 - Camber and the Edge APIs are paid products with free entry points. Their pricing pages are the source of truth if a price here ever disagrees.
 
 ## Contact
