@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="OmniLertLab shield logo">
+  <rect width="256" height="256" rx="52" fill="#0b1220"/>
+  <path d="M128 26 206 58v68c0 54-32 88-78 104C82 214 50 180 50 126V58Z" fill="#0f766e" stroke="#2dd4bf" stroke-width="7" stroke-linejoin="round"/>
+  <path d="m92 128 25 25 49-54" fill="none" stroke="#ffffff" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
