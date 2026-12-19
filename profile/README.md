@@ -36,7 +36,7 @@ OmniLertLab is an independent software lab by Mehrshad Hamavandy. This organisat
 
 ### mcp-doctor — audit the configuration before it leaks
 
-A security scanner for MCP configurations in Claude Code, Cursor, VS Code and Windsurf. It looks for leaked secrets, dangerous permissions, tool poisoning and schema drift, and reports a 0–100 score with concrete fixes. Free and MIT-licensed; clone-and-run today, with the npm package listed as coming soon in the repository.
+A security scanner for MCP configurations in Claude Code, Cursor, VS Code and Windsurf. It looks for leaked secrets, dangerous permissions, tool poisoning and schema drift, and reports a 0–100 score with concrete fixes. Free and MIT-licensed; run it with `npx @omnilertlab/mcp-doctor`.
 
 [Try mcp-doctor](https://mcp-doctor.omnilert.tech) · [Star on GitHub](https://github.com/omnilertlab/mcp-doctor) · [Listed on Glama](https://glama.ai/mcp/servers/omnilertlab/mcp-doctor)
 
@@ -83,7 +83,7 @@ An interactive guide and playground for Rattle: read a short lesson, run the exa
 
 - Links and prices on this page were checked on 19 December 2026. If a product is not live yet, it is labelled coming soon above rather than linked to a dead page.
 - The open-source tools are early and their star counts are small. They are free to inspect, run and fork — judge them by the code and the checks, not by badges.
-- npm packages for mcp-doctor and mcp-lock are still pending; the repositories describe the clone-and-run and GitHub Action routes that work today.
+- mcp-doctor is on npm: run it with `npx @omnilertlab/mcp-doctor`. The npm package for mcp-lock is still pending; its repository describes the clone-and-run and GitHub Action routes that work today.
 - Camber and the Edge APIs are paid products with free entry points. Their pricing pages are the source of truth if a price here ever disagrees.
 
 ## Contact
