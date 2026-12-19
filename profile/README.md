@@ -42,7 +42,7 @@ A security scanner for MCP configurations in Claude Code, Cursor, VS Code and Wi
 
 ### mcp-lock — pin tool schemas, fail CI on drift
 
-A companion CLI and GitHub Action that pins MCP tool schemas and fails CI when a tool changes without review — the rug-pull and drift problem, caught in the pull request instead of in production. Free and MIT-licensed; the GitHub Action works from the repository today, and the first npm publish is still pending.
+A companion CLI and GitHub Action that pins MCP tool schemas and fails CI when a tool changes without review — the rug-pull and drift problem, caught in the pull request instead of in production. Free and MIT-licensed; run the CLI with `npx @omnilertlab/mcp-lock`, or use the GitHub Action.
 
 [Star on GitHub](https://github.com/omnilertlab/mcp-lock) · [MCP Trust Ledger](https://ledger.omnilert.tech)
 
@@ -83,7 +83,7 @@ An interactive guide and playground for Rattle: read a short lesson, run the exa
 
 - Links and prices on this page were checked on 19 December 2026. If a product is not live yet, it is labelled coming soon above rather than linked to a dead page.
 - The open-source tools are early and their star counts are small. They are free to inspect, run and fork — judge them by the code and the checks, not by badges.
-- mcp-doctor is on npm: run it with `npx @omnilertlab/mcp-doctor`. The npm package for mcp-lock is still pending; its repository describes the clone-and-run and GitHub Action routes that work today.
+- both MCP tools are on npm: run them with `npx @omnilertlab/mcp-doctor` and `npx @omnilertlab/mcp-lock`.
 - Camber and the Edge APIs are paid products with free entry points. Their pricing pages are the source of truth if a price here ever disagrees.
 
 ## Contact
