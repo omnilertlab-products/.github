@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="OmniLertLab shield logo">
-  <rect width="256" height="256" rx="52" fill="#0b1220"/>
-  <path d="M128 26 206 58v68c0 54-32 88-78 104C82 214 50 180 50 126V58Z" fill="#0f766e" stroke="#2dd4bf" stroke-width="7" stroke-linejoin="round"/>
-  <path d="m92 128 25 25 49-54" fill="none" stroke="#ffffff" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="OmniLertLab Products"><rect width="256" height="256" rx="52" fill="#0B0F14"/><path d="M128 30 L194 54 V122 C194 170 167 202 128 226 C89 202 62 170 62 122 V54 Z" fill="none" stroke="#E8EDF2" stroke-width="13" stroke-linejoin="round"/><rect x="92" y="82" width="30" height="30" rx="7" fill="#E8EDF2"/><rect x="134" y="82" width="30" height="30" rx="7" fill="#10B981"/><rect x="92" y="124" width="30" height="30" rx="7" fill="#10B981"/><rect x="134" y="124" width="30" height="30" rx="7" fill="#E8EDF2"/><circle cx="128" cy="188" r="7" fill="#10B981"/></svg>

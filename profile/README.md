@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/omnilertlab-products/.github/main/profile/assets/logo.svg" width="112" alt="OmniLertLab shield logo" />
+  <img src="https://raw.githubusercontent.com/omnilertlab-products/.github/main/profile/assets/logo.svg" width="112" alt="OmniLertLab Products logo" />
 </p>
 
 <h1 align="center">OmniLertLab Products</h1>
