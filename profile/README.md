@@ -27,7 +27,7 @@ OmniLertLab is an independent software lab by Mehrshad Hamavandy. This organisat
 | You need to | Start with | Try it | Price / status |
 | --- | --- | --- | --- |
 | Audit an MCP configuration for leaked secrets and risky permissions | **mcp-doctor** | [Try mcp-doctor](https://mcp-doctor.omnilert.tech) · [GitHub](https://github.com/omnilertlab/mcp-doctor) | Free, MIT |
-| Stop unreviewed MCP tool-schema drift reaching production | **mcp-lock** | [npm](https://www.npmjs.com/package/@omnilertlab/mcp-lock) · [Trust Ledger](https://ledger.omnilert.tech) | Free, MIT |
+| Stop unreviewed MCP tool-schema drift reaching production | **mcp-lock** | [GitHub](https://github.com/omnilertlab/mcp-lock) · [Action](https://github.com/omnilertlab/mcp-lock-action) · [npm](https://www.npmjs.com/package/@omnilertlab/mcp-lock) · [Trust Ledger](https://ledger.omnilert.tech) | Free, MIT |
 | Monitor an EU-facing website against a technical baseline | **Camber** | [Run the free scan](https://camber.omnilert.tech) · [Pricing](https://camber.omnilert.tech/pricing) | Free scan; Evidence Pack $69 one-time; plans from $79/month |
 | Add sanctions, domain-trust and content checks to your own stack | **Edge APIs** | [Get an API key](https://api.omnilert.tech) · [Documentation](https://api.omnilert.tech/docs) | Free tier; Starter $19/month; Pro $49/month |
 | Run hosted security and compliance checks without hosting them | **Apify Actors** | [Browse the Actors](https://apify.com/omnilertlab) | 10 public Actors; see each Actor for pricing |
@@ -44,7 +44,7 @@ A security scanner for MCP configurations in Claude Code, Cursor, VS Code and Wi
 
 A companion CLI and GitHub Action that pins MCP tool schemas and fails CI when a tool changes without review — the rug-pull and drift problem, caught in the pull request instead of in production. Free and MIT-licensed; run the CLI with `npx @omnilertlab/mcp-lock`, or use the GitHub Action.
 
-[npm package](https://www.npmjs.com/package/@omnilertlab/mcp-lock) · [MCP Trust Ledger](https://ledger.omnilert.tech)
+[Star on GitHub](https://github.com/omnilertlab/mcp-lock) · [GitHub Action](https://github.com/omnilertlab/mcp-lock-action) · [npm package](https://www.npmjs.com/package/@omnilertlab/mcp-lock) · [MCP Trust Ledger](https://ledger.omnilert.tech)
 
 ## Compliance
 
